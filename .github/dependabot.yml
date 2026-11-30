@@ -17,6 +17,12 @@ updates:
       include: "scope"
     cooldown:
       default-days: 3
+    # GitTools Actions v5 requires GitVersion 7 and a configuration migration.
+    ignore:
+      - dependency-name: "gittools/actions/gitversion/setup"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "gittools/actions/gitversion/execute"
+        update-types: ["version-update:semver-major"]
     groups:
       github-actions:
         patterns:
