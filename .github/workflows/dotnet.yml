@@ -34,13 +34,13 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@389fe43e6b0189b98c40c43553070ac029304635 # v5.0.0
+        uses: gittools/actions/gitversion/setup@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
         with:
           versionSpec: 6.x
 
       - name: Determine package version
         id: gitversion
-        uses: gittools/actions/gitversion/execute@389fe43e6b0189b98c40c43553070ac029304635 # v5.0.0
+        uses: gittools/actions/gitversion/execute@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
         with:
           configFilePath: GitVersion.yml
 
@@ -81,13 +81,13 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Install GitVersion
-        uses: gittools/actions/gitversion/setup@389fe43e6b0189b98c40c43553070ac029304635
+        uses: gittools/actions/gitversion/setup@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
         with:
           versionSpec: 6.x
 
       - name: Determine package version
         id: gitversion
-        uses: gittools/actions/gitversion/execute@389fe43e6b0189b98c40c43553070ac029304635
+        uses: gittools/actions/gitversion/execute@220647997b450f3e9364b6cf6a357197f17d924b # v4.7.2
         with:
           configFilePath: GitVersion.yml
 
